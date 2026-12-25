@@ -1,0 +1,16 @@
+streamlit
+openai-whisper
+opencv-python-headless
+Pillow
+transformers
+torch
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-ollama
+langchain-groq
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+python-dotenv
+huggingface-hub
