@@ -144,7 +144,7 @@ Follow these steps to run VideoMind AI locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/VideoMind-AI.git
+git clone https://github.com/sanyamjain-2006/chat-with-your-videos.git
 
 cd VideoMind-AI
 ```
@@ -272,7 +272,7 @@ If you encounter a bug or have an idea for a new feature, feel free to open an i
 ---
 
 ## 👨‍💻 Author
-
+Sanyam Jain
 **Developed as an AI/ML learning project.**
 
 Exploring the integration of Multimodal AI, Computer Vision, Speech Recognition, Semantic Search, and Retrieval-Augmented Generation.
